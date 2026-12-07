@@ -42,7 +42,7 @@ TW/SR = Tumbleweed-Slowroll (Development/Advanced-user/Rescue use only).
 
 ---
 
-*We are Pi4, Pi5 for TW DIY installer builds, & ARM64 [Embedded Boot](https://github.com/ARM-software/ebbr) / [Server Boot](https://github.com/ARM-software/sbsa-acs) compatible.*
+*We are x86-64, Pi4, Pi5 (TW only & experimental), & ARM64 [Embedded Boot](https://github.com/ARM-software/ebbr) / [Server Boot](https://github.com/ARM-software/sbsa-acs) compatible.*
 
 See our [Rockstor’s “Built on openSUSE” installer](/docs/installation/installer-howto.html) and 
 [Making a Rockstor USB install disk](/docs/installation/quickstart.html#making-a-rockstor-usb-install-disk)
