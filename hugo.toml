@@ -1,6 +1,8 @@
 baseURL = 'https://rockstor.com/'
-languageCode = 'en-us'
 title = 'Rockstor | Linux & BTRFS powered Opensource NAS solution'
+
+[languages]
+  [languages.en]
 
 # Min Hugo version (normally in theme.toml)
 # https://gohugo.io/getting-started/configuration/#cascade
